@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ads Budget Planner in Rupees: Google &amp; Meta Ads ROI Calculator (with GST) | Digital Veda</title>
+    <meta name="description" content="Free ads budget planner in rupees for Indian small businesses. Plan a Google or Meta (Facebook/Instagram) ads budget, add 18% GST, and see clicks, leads, customers, ROAS and profit as a funnel." />
+    <link rel="canonical" href="https://digitalveda.in/tools/ads-budget-planner/" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta name="theme-color" content="#2B0F4C" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Digital Veda" />
+    <meta property="og:title" content="Ads Budget Planner in Rupees: Google &amp; Meta Ads ROI Calculator (with GST)" />
+    <meta property="og:description" content="Put in your monthly ad budget and see how many clicks, leads, customers and revenue it may bring back. Free, no sign-up." />
+    <meta property="og:url" content="https://digitalveda.in/tools/ads-budget-planner/" />
+    <meta property="og:image" content="https://digitalveda.in/tools/ads-budget-planner/og.png" />
+    <meta property="og:locale" content="en_IN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Ads Budget Planner in Rupees (with GST) | Digital Veda" />
+    <meta name="twitter:description" content="Plan a Google or Meta ads budget in rupees and see what it can bring back." />
+    <meta name="twitter:image" content="https://digitalveda.in/tools/ads-budget-planner/og.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Ads Budget Planner (₹)",
+        "url": "https://digitalveda.in/tools/ads-budget-planner/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Any (runs in the browser)",
+        "inLanguage": "en-IN",
+        "isAccessibleForFree": true,
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" },
+        "description": "Plan a Google or Meta ads budget in rupees with 18% GST and see clicks, leads, customers, revenue, ROAS and profit.",
+        "publisher": { "@type": "Organization", "name": "Digital Veda", "url": "https://digitalveda.in/" }
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          { "@type": "Question", "name": "How much should I spend on Google Ads per month?", "acceptedAnswer": { "@type": "Answer", "text": "Work backwards from customers, not from a round number. Decide how many new customers you want, guess your cost per click and conversion rates, and let the planner show the budget. Many local businesses in India start with ₹10,000 to ₹30,000 a month for a test, but the right number is the one where your cost per customer is lower than what a customer is worth to you." } },
+          { "@type": "Question", "name": "Is GST charged on Facebook ads in India?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. When Meta or Google bill you through their Indian entities, they add 18% GST on top of your ad spend. If your business is GST-registered and you add your GSTIN to the ad account, you can usually claim it back as input tax credit. Check with your accountant for your case." } },
+          { "@type": "Question", "name": "What is ROAS?", "acceptedAnswer": { "@type": "Answer", "text": "ROAS means return on ad spend: revenue from ads divided by what you spent on ads. A ROAS of 3x means every ₹1 of ads brought back ₹3 of sales. In this planner, ROAS uses ad spend before GST, the way ad platforms report it." } },
+          { "@type": "Question", "name": "What is a good cost per lead?", "acceptedAnswer": { "@type": "Answer", "text": "A good cost per lead is one you can afford. Multiply your lead-to-customer rate by what a customer is worth: if 1 in 5 leads buys and a customer is worth ₹2,000, each lead is worth about ₹400, so anything well under that is good for you." } },
+          { "@type": "Question", "name": "Google ads or Meta ads for a local shop?", "acceptedAnswer": { "@type": "Answer", "text": "Google Search catches people who are already looking, like 'dentist near me', so clicks cost more but convert better. Meta (Facebook and Instagram) creates demand with pictures and videos, so clicks are cheaper but people are less ready to buy. Many local shops start with Google for urgent needs and Meta for offers and repeat visits." } },
+          { "@type": "Question", "name": "How long before ads work?", "acceptedAnswer": { "@type": "Answer", "text": "Expect the first two to four weeks to be a learning phase where results are weaker and costs are higher. Give a campaign at least a month, and ideally three, before judging it. That is why the planner includes a 3-month ramp." } },
+          { "@type": "Question", "name": "Are these numbers guaranteed?", "acceptedAnswer": { "@type": "Answer", "text": "No. The planner only does the maths on your own guesses. Real results depend on your offer, your ad, your website or WhatsApp replies, your competitors and the season. Use it to plan and to spot which number matters most, then replace the guesses with real numbers after a few weeks." } }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <svg class="sr-only" aria-hidden="true" focusable="false">
+      <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" /><feColorMatrix type="saturate" values="0" /></filter>
+    </svg>
+    <div class="grain" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo-sticker" href="https://digitalveda.in/tools/">DIGITAL VEDA <span>·</span> FREE TOOLS</a>
+      <nav class="top-nav" aria-label="Page sections">
+        <a href="#planner">Planner</a>
+        <a href="#guide">Guide</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="sky" aria-hidden="true">
+          <div class="stars" data-speed="0.15"></div>
+          <div class="sun" data-speed="0.35"></div>
+          <svg class="cloud cloud-a" data-speed="0.55" viewBox="0 0 200 80"><path d="M30 64c-16 0-24-18-10-28 0-16 22-24 34-12 8-18 40-20 48 2 14-8 34 0 32 18 18 0 22 20 6 20z" /></svg>
+          <svg class="cloud cloud-b" data-speed="0.45" viewBox="0 0 200 80"><path d="M30 64c-16 0-24-18-10-28 0-16 22-24 34-12 8-18 40-20 48 2 14-8 34 0 32 18 18 0 22 20 6 20z" /></svg>
+          <svg class="palm palm-left" data-speed="0.7" viewBox="0 0 160 320"><path d="M78 320c4-80 2-150-6-210l10-2c10 60 12 130 8 212z" /><path d="M76 112c-30-30-64-30-76-12 26-6 48 2 70 20zM78 108c-10-40-40-60-62-54 24 8 40 26 56 58zM80 106c8-42 36-62 62-58-24 10-40 30-54 60zM82 112c30-26 66-22 78-2-26-8-50-2-72 16zM78 110c-34-6-58 10-62 34 16-18 36-26 64-26z" /></svg>
+          <svg class="palm palm-right" data-speed="0.8" viewBox="0 0 160 320"><path d="M78 320c4-80 2-150-6-210l10-2c10 60 12 130 8 212z" /><path d="M76 112c-30-30-64-30-76-12 26-6 48 2 70 20zM78 108c-10-40-40-60-62-54 24 8 40 26 56 58zM80 106c8-42 36-62 62-58-24 10-40 30-54 60zM82 112c30-26 66-22 78-2-26-8-50-2-72 16zM78 110c-34-6-58 10-62 34 16-18 36-26 64-26z" /></svg>
+          <div class="grid-floor"></div>
+        </div>
+        <div class="hero-copy">
+          <p class="kicker sticker tilt-l">Free · No sign-up · Nothing leaves your phone</p>
+          <h1 id="hero-title" class="display">Ads Budget Planner <span class="rupee">(₹)</span></h1>
+          <p class="lede">Put in your monthly Google or Meta ad budget. See how many clicks, leads, customers and rupees it may bring back.</p>
+          <a class="btn btn-primary btn-big" href="#planner" data-jump>Start planning</a>
+        </div>
+      </section>
+
+      <section id="planner" class="planner paper" aria-labelledby="planner-title">
+        <div class="wrap">
+          <h2 id="planner-title" class="section-title">Plan your month</h2>
+          <p class="instruction">Pick a mode, then change the numbers. Everything updates live.</p>
+
+          <div class="mode-toggle" role="radiogroup" aria-label="Planner mode">
+            <button type="button" class="mode-key is-on" role="radio" aria-checked="true" data-mode="budget"><span class="mode-big">I have a budget</span><span class="mode-small">Budget → customers</span></button>
+            <button type="button" class="mode-key" role="radio" aria-checked="false" data-mode="target"><span class="mode-big">I want customers</span><span class="mode-small">Customers → budget</span></button>
+          </div>
+
+          <div class="presets">
+            <p class="presets-label">Try an example <span class="tiny-note">(example, not a benchmark)</span></p>
+            <div class="preset-row" id="preset-row"></div>
+          </div>
+
+          <div class="planner-grid">
+            <form class="card inputs-card" id="inputs" autocomplete="off" onsubmit="return false">
+              <div class="example-banner sticker tilt-r" id="example-banner">Example numbers, replace them with your own</div>
+
+              <fieldset class="group">
+                <legend>Where will you advertise?</legend>
+                <div class="seg" role="radiogroup" aria-label="Platform">
+                  <button type="button" class="seg-btn is-on" role="radio" aria-checked="true" data-platform="google">Google Search</button>
+                  <button type="button" class="seg-btn" role="radio" aria-checked="false" data-platform="meta">Meta (FB + Insta)</button>
+                  <button type="button" class="seg-btn" role="radio" aria-checked="false" data-platform="split">Split</button>
+                </div>
+                <div class="field" data-field="googleShare" data-min="0" data-max="100" data-step="5" data-unit="pct" data-show="split" hidden>
+                  <label for="in-googleShare">Google share of budget <span class="field-aside" id="split-aside"></span></label>
+                  <div class="field-row"><input type="range" aria-label="Google share slider" /><span class="numbox"><input id="in-googleShare" type="text" inputmode="decimal" /><span class="unit">%</span></span></div>
+                  <p class="hint">The rest goes to Meta. The planner uses one blended cost per click.</p>
+                </div>
+              </fieldset>
+
+              <fieldset class="group">
+                <legend>Your goal</legend>
+                <div class="field" data-field="budget" data-min="1000" data-max="2500000" data-step="500" data-scale="log" data-unit="inr" data-mode-only="budget">
+                  <label for="in-budget">Monthly ad budget</label>
+                  <div class="field-row"><input type="range" aria-label="Monthly ad budget slider" /><span class="numbox"><span class="unit unit-pre">₹</span><input id="in-budget" type="text" inputmode="numeric" /></span></div>
+                  <p class="hint">What you pay Google or Meta for ads, before GST.</p>
+                </div>
+                <div class="field" data-field="targetCustomers" data-min="1" data-max="2000" data-step="1" data-scale="log" data-unit="count" data-mode-only="target" hidden>
+                  <label for="in-targetCustomers">New customers you want per month</label>
+                  <div class="field-row"><input type="range" aria-label="Target customers slider" /><span class="numbox"><input id="in-targetCustomers" type="text" inputmode="numeric" /></span></div>
+                  <p class="hint">Paying customers, not enquiries.</p>
+                </div>
+              </fieldset>
+
+              <fieldset class="group">
+                <legend>Your guesses</legend>
+                <div class="field" data-field="cpc" data-min="1" data-max="300" data-step="0.5" data-scale="log" data-unit="inr" data-decimals="2">
+                  <label for="in-cpc">Cost per click</label>
+                  <div class="field-row"><input type="range" aria-label="Cost per click slider" /><span class="numbox"><span class="unit unit-pre">₹</span><input id="in-cpc" type="text" inputmode="decimal" /></span></div>
+                  <p class="hint">What one click on your ad costs.</p>
+                </div>
+                <div class="field" data-field="clickToLead" data-min="0.5" data-max="50" data-step="0.5" data-unit="pct" data-decimals="1">
+                  <label for="in-clickToLead">Click-to-lead rate</label>
+                  <div class="field-row"><input type="range" aria-label="Click-to-lead rate slider" /><span class="numbox"><input id="in-clickToLead" type="text" inputmode="decimal" /><span class="unit">%</span></span></div>
+                  <p class="hint">Out of 100 clicks, how many call, WhatsApp or fill a form?</p>
+                </div>
+                <div class="field" data-field="leadToCustomer" data-min="1" data-max="100" data-step="1" data-unit="pct" data-decimals="1">
+                  <label for="in-leadToCustomer">Lead-to-customer rate</label>
+                  <div class="field-row"><input type="range" aria-label="Lead-to-customer rate slider" /><span class="numbox"><input id="in-leadToCustomer" type="text" inputmode="decimal" /><span class="unit">%</span></span></div>
+                  <p class="hint">Out of 100 enquiries, how many actually pay?</p>
+                </div>
+                <div class="field" data-field="orderValue" data-min="100" data-max="500000" data-step="50" data-scale="log" data-unit="inr">
+                  <label for="in-orderValue">Average order or customer value</label>
+                  <div class="field-row"><input type="range" aria-label="Order value slider" /><span class="numbox"><span class="unit unit-pre">₹</span><input id="in-orderValue" type="text" inputmode="numeric" /></span></div>
+                  <p class="hint">What a customer pays you per purchase.</p>
+                </div>
+                <div class="field" data-field="repeat" data-min="1" data-max="24" data-step="0.5" data-unit="count" data-decimals="1">
+                  <label for="in-repeat">Purchases per customer <span class="field-aside">(optional)</span></label>
+                  <div class="field-row"><input type="range" aria-label="Purchases per customer slider" /><span class="numbox"><input id="in-repeat" type="text" inputmode="decimal" /><span class="unit">×</span></span></div>
+                  <p class="hint">Leave at 1 if you only count the first purchase.</p>
+                </div>
+              </fieldset>
+
+              <fieldset class="group">
+                <legend>Taxes and fees</legend>
+                <div class="switch-row">
+                  <label class="switch">
+                    <input type="checkbox" id="gst-toggle" checked />
+                    <span class="switch-track" aria-hidden="true"><span class="switch-knob"></span></span>
+                    <span class="switch-label">Add 18% GST on ad spend</span>
+                  </label>
+                  <button type="button" class="tip-btn" aria-expanded="false" aria-controls="gst-tip" aria-label="What is this GST?">?</button>
+                </div>
+                <p class="tip-bubble" id="gst-tip" hidden>Google and Meta add 18% GST when they bill you through their Indian entities. GST-registered businesses can usually claim it back as input tax credit.</p>
+
+                <div class="fee-head">
+                  <span class="fee-title">Agency / management fee <span class="field-aside">(optional)</span></span>
+                  <div class="seg seg-small" role="radiogroup" aria-label="Fee type">
+                    <button type="button" class="seg-btn is-on" role="radio" aria-checked="true" data-fee="pct">%</button>
+                    <button type="button" class="seg-btn" role="radio" aria-checked="false" data-fee="flat">₹</button>
+                  </div>
+                </div>
+                <div class="field" data-field="feeValue" data-min="0" data-max="50" data-step="1" data-unit="pct" data-decimals="1">
+                  <label for="in-feeValue" class="sr-only">Agency fee</label>
+                  <div class="field-row"><input type="range" aria-label="Agency fee slider" /><span class="numbox"><span class="unit unit-pre" data-fee-pre hidden>₹</span><input id="in-feeValue" type="text" inputmode="decimal" /><span class="unit" data-fee-post>%</span></span></div>
+                  <p class="hint" id="fee-hint">Percent of ad spend. Leave at 0 if you run ads yourself.</p>
+                </div>
+              </fieldset>
+
+              <button type="button" class="btn btn-ghost" id="reset-btn">Reset to example numbers</button>
+            </form>
+
+            <div class="results-col">
+              <div class="card machine-card" id="machine-card">
+                <div class="machine-head">
+                  <h3 class="machine-title">The Money Funnel</h3>
+                  <span class="tweak-counter sticker tilt-r" id="tweak-counter">Tweaks: 0</span>
+                </div>
+                <div class="machine" id="machine">
+                  <svg class="funnel-svg" viewBox="0 0 320 470" role="img" aria-labelledby="funnel-desc">
+                    <desc id="funnel-desc">A cartoon funnel machine: budget turns into clicks, then leads, then customers, then revenue in a coin jar.</desc>
+                    <defs>
+                      <pattern id="stripes" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><rect width="6" height="14" fill="rgba(255,243,220,.28)" /></pattern>
+                      <clipPath id="jar-clip"><rect x="102" y="372" width="116" height="84" rx="14" /></clipPath>
+                    </defs>
+                    <g class="gear" id="gear" transform="translate(286 60)"><path d="M-6-22h12l2 7 6 3 6-4 8 8-4 6 3 6 7 2v12l-7 2-3 6 4 6-8 8-6-4-6 3-2 7h-12l-2-7-6-3-6 4-8-8 4-6-3-6-7-2v-12l7-2 3-6-4-6 8-8 6 4 6-3z" fill="#3FA9F5" stroke="#170B26" stroke-width="3" /><circle r="7" fill="#FFF3DC" stroke="#170B26" stroke-width="3" /></g>
+                    <ellipse cx="150" cy="40" rx="140" ry="20" fill="#2B0F4C" stroke="#170B26" stroke-width="3" />
+                    <path d="M10 40 L290 40 L254 112 L46 112 Z" fill="#FF3D81" stroke="#170B26" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M10 40 L290 40 L254 112 L46 112 Z" fill="url(#stripes)" />
+                    <path d="M46 112 L254 112 L222 184 L78 184 Z" fill="#FF7A1A" stroke="#170B26" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M46 112 L254 112 L222 184 L78 184 Z" fill="url(#stripes)" />
+                    <path d="M78 184 L222 184 L194 256 L106 256 Z" fill="#FFC93C" stroke="#170B26" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M78 184 L222 184 L194 256 L106 256 Z" fill="url(#stripes)" />
+                    <path d="M106 256 L194 256 L176 328 L124 328 Z" fill="#00C9A7" stroke="#170B26" stroke-width="3" stroke-linejoin="round" />
+                    <path d="M106 256 L194 256 L176 328 L124 328 Z" fill="url(#stripes)" />
+                    <rect x="130" y="328" width="40" height="34" fill="#5B2A86" stroke="#170B26" stroke-width="3" />
+                    <g fill="#FFF3DC" stroke="#170B26" stroke-width="2"><circle cx="30" cy="54" r="4" /><circle cx="270" cy="54" r="4" /><circle cx="60" cy="126" r="4" /><circle cx="240" cy="126" r="4" /><circle cx="92" cy="198" r="4" /><circle cx="208" cy="198" r="4" /><circle cx="118" cy="270" r="4" /><circle cx="182" cy="270" r="4" /></g>
+                    <g id="coins"></g>
+                    <rect x="102" y="372" width="116" height="84" rx="14" fill="#FFF3DC" stroke="#170B26" stroke-width="3" />
+                    <g clip-path="url(#jar-clip)"><rect id="jar-fill" x="102" y="456" width="116" height="0" fill="#FFC93C" /><rect id="jar-wave" x="102" y="452" width="116" height="6" fill="#FF7A1A" opacity="0" /></g>
+                    <g stroke="#170B26" stroke-width="2" font-family="Space Grotesk, sans-serif" font-size="11" font-weight="700" fill="#170B26"><line x1="206" y1="435" x2="218" y2="435" /><text x="224" y="439">1×</text><line x1="206" y1="414" x2="218" y2="414" /><text x="224" y="418">2×</text><line x1="206" y1="372" x2="218" y2="372" /><text x="224" y="376">4×</text></g>
+                    <rect x="96" y="364" width="128" height="14" rx="6" fill="#3FA9F5" stroke="#170B26" stroke-width="3" />
+                  </svg>
+                  <ol class="funnel-labels" aria-live="polite">
+                    <li class="fl fl-budget"><span class="fl-name" id="fl-budget-name">Budget</span><span class="fl-val" id="out-budget">₹0</span></li>
+                    <li class="fl fl-clicks"><span class="fl-name">Clicks</span><span class="fl-val" id="out-clicks">0</span></li>
+                    <li class="fl fl-leads"><span class="fl-name">Leads</span><span class="fl-val" id="out-leads">0</span></li>
+                    <li class="fl fl-customers"><span class="fl-name">Customers</span><span class="fl-val" id="out-customers">0</span></li>
+                    <li class="fl fl-revenue"><span class="fl-name">Revenue</span><span class="fl-val" id="out-revenue">₹0</span></li>
+                  </ol>
+                  <div class="badge-slot" id="badge-slot" aria-live="polite"></div>
+                  <div class="confetti" id="confetti" aria-hidden="true"></div>
+                </div>
+                <p class="roas-line">ROAS <strong id="out-roas">0×</strong> <span class="roas-note">revenue ÷ ad spend before GST</span></p>
+                <div class="warning-sticker" id="warning" hidden>
+                  <svg class="warn-face" viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="26" fill="#FFC93C" stroke="#170B26" stroke-width="3" /><circle cx="21" cy="25" r="3.5" fill="#170B26" /><circle cx="39" cy="25" r="3.5" fill="#170B26" /><path d="M19 42c6-6 16-6 22 0" fill="none" stroke="#170B26" stroke-width="3" stroke-linecap="round" /></svg>
+                  <div>
+                    <p class="warn-title">Uh-oh, this plan loses money</p>
+                    <p class="warn-body" id="warning-body"></p>
+                  </div>
+                </div>
+                <div class="stamp-card" aria-label="Stamps collected">
+                  <span class="stamp-card-label">Stamp card</span>
+                  <span class="stamp" data-stamp="1">Break-even</span>
+                  <span class="stamp" data-stamp="2">Doubled</span>
+                  <span class="stamp" data-stamp="3">Money machine</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="metrics" id="metrics">
+            <div class="card metric"><span class="metric-name">Cost per lead</span><span class="metric-val" id="out-cpl">₹0</span></div>
+            <div class="card metric"><span class="metric-name">Cost per customer (CAC)</span><span class="metric-val" id="out-cac">₹0</span></div>
+            <div class="card metric metric-profit" id="profit-card"><span class="metric-name">Profit after ads, GST &amp; fees</span><span class="metric-val" id="out-profit">₹0</span><span class="metric-note">Your own product costs are not included.</span></div>
+            <div class="card metric"><span class="metric-name">Daily budget</span><span class="metric-val" id="out-daily">₹0</span><span class="metric-note">Monthly ÷ 30.4 days</span></div>
+            <div class="card metric metric-wide"><span class="metric-name">Break-even cost per click</span><span class="metric-sentence">You make money as long as a click costs less than <strong id="out-becpc">₹0</strong></span></div>
+          </div>
+
+          <div class="card cash-card">
+            <h3 class="card-title">Cash out this month</h3>
+            <dl class="cash-list">
+              <div><dt>Ad spend (before GST)</dt><dd id="out-spend">₹0</dd></div>
+              <div><dt>GST (18%)</dt><dd id="out-gst">₹0</dd></div>
+              <div><dt>Agency fee</dt><dd id="out-fee">₹0</dd></div>
+              <div class="cash-total"><dt>Total cash out</dt><dd id="out-total">₹0</dd></div>
+            </dl>
+            <p class="split-line" id="split-line" hidden></p>
+          </div>
+
+          <h3 class="strip-title">What if...</h3>
+          <div class="whatif-strip" id="whatif-strip"></div>
+
+          <div class="card ramp-card">
+            <div class="ramp-head">
+              <h3 class="card-title">First 3 months</h3>
+              <span class="sticker tilt-l assumption">Assumption, change it</span>
+            </div>
+            <p class="ramp-intro">Ads have a learning phase. We assume month 1 brings 70% of the planned results, month 2 brings 90%, and month 3 brings 100%. You pay the full amount every month.</p>
+            <div class="table-scroll">
+              <table class="ramp-table">
+                <thead><tr><th scope="col">Month</th><th scope="col">Results %</th><th scope="col">Cash out</th><th scope="col">Customers</th><th scope="col">Revenue</th><th scope="col">Profit</th><th scope="col">Running total</th></tr></thead>
+                <tbody id="ramp-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" class="btn btn-primary" id="copy-btn">Copy summary</button>
+            <button type="button" class="btn btn-secondary" id="csv-btn">Download CSV</button>
+            <span class="toast" id="toast" role="status"></span>
+          </div>
+          <p class="honest-note">Honest bit: these numbers are only as good as your guesses. Run ads for a few weeks, then put your real numbers back in.</p>
+        </div>
+      </section>
+
+      <section class="story" id="story" aria-labelledby="story-title">
+        <div class="story-inner">
+          <h2 id="story-title" class="section-title light">Follow one ₹100 note</h2>
+          <div class="story-track" id="story-track">
+            <article class="panel story-panel"><span class="panel-num">1</span><h3>₹100 buys 5 clicks</h3><p>At ₹20 a click, Google or Meta sends 5 people to your page, profile or WhatsApp.</p></article>
+            <article class="panel story-panel"><span class="panel-num">2</span><h3>5 clicks make 0.4 leads</h3><p>If 8 in 100 visitors enquire, 5 clicks give you 0.4 of an enquiry. Small numbers add up over a month.</p></article>
+            <article class="panel story-panel"><span class="panel-num">3</span><h3>0.4 leads make 0.08 customers</h3><p>If 1 in 5 enquiries pays, that is 0.08 of a customer for every ₹100. Your follow-up matters here.</p></article>
+            <article class="panel story-panel"><span class="panel-num">4</span><h3>0.08 customers bring ₹160</h3><p>At ₹2,000 per order, ₹100 of ads brings back ₹160. That is a ROAS of 1.6×, before GST and your own costs.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section id="guide" class="guide paper" aria-labelledby="guide-title">
+        <div class="wrap">
+          <h2 id="guide-title" class="section-title">The no-jargon guide to ad budgets</h2>
+          <div class="comic-grid">
+            <article class="panel reveal">
+              <h3>How to set an ads budget for a small business in India</h3>
+              <p>Most owners pick a round number like ₹5,000 or ₹50,000 and hope. A better way is to start from the customer. Ask yourself: how many new customers do I want this month, and what is one customer worth to me? A salon client who comes back four times a year is worth far more than one haircut. A coaching admission might be worth ₹25,000 in one go.</p>
+              <p>Then make three honest guesses: what a click will cost, how many clicks turn into enquiries (calls, WhatsApp messages, form fills) and how many enquiries turn into paying customers. Multiply them and you get your cost per customer. If that cost is comfortably below what a customer is worth, you have a plan worth testing. If not, fix the weakest number first, usually your offer, your landing page or how fast you reply to enquiries.</p>
+              <p>Start small for the first month, something you can afford to learn with, and only scale the budget after your real numbers come in.</p>
+            </article>
+            <article class="panel reveal">
+              <h3>CPC vs CPM: what are you paying for?</h3>
+              <p><strong>CPC</strong> means cost per click: you pay each time someone clicks your ad. Google Search ads are usually bought this way, and clicks for services like doctors, lawyers or coaching can cost ₹20 to ₹150 or more in big cities.</p>
+              <p><strong>CPM</strong> means cost per mille, or cost per 1,000 impressions: you pay for your ad being shown, whether or not anyone clicks. Meta often charges this way. To use this planner with Meta, turn CPM into a cost per click: divide your CPM by 10 times your click-through rate. For example, a ₹150 CPM with a 1% click-through rate works out to ₹15 per click.</p>
+            </article>
+            <article class="panel reveal">
+              <h3>What a good ROAS means</h3>
+              <p>ROAS, or return on ad spend, is revenue divided by ad spend. A ROAS of 1× means you got back exactly what you spent on ads, which still leaves you out of pocket once you pay GST, fees and the cost of the product or service itself. A ROAS of 2× doubles your ad money, and 4× or more is usually healthy for most small businesses.</p>
+              <p>What counts as "good" depends on your margin. A restaurant with 30% margins needs a much higher ROAS than a consultant who keeps 80% of every rupee. Always look at profit, not just ROAS.</p>
+            </article>
+            <article class="panel reveal">
+              <h3>Why GST is added to your ad bill</h3>
+              <p>Google India and Meta's Indian entity charge 18% GST on advertising services. So a ₹10,000 ad budget actually costs ₹11,800 in cash. If your business is GST-registered and you add your GSTIN in the ad account's billing settings, you will get a proper tax invoice and can usually claim the GST back as input tax credit. If you are not registered, the GST is a real cost, so keep the toggle on when planning.</p>
+            </article>
+            <article class="panel reveal">
+              <h3>Why the first month costs more (the learning phase)</h3>
+              <p>When a campaign is new, Google's and Meta's systems do not yet know who is likely to respond. They test different people, places and times, and some of that money is spent learning. Meta even labels new ad sets as "Learning". Results in the first two to four weeks are usually weaker, and costs per lead are higher. Changing your ads too often restarts the learning. That is why this planner shows a 3-month ramp: plan your cash for a slower start, and judge the campaign on month two and three, not week one.</p>
+            </article>
+            <article class="panel reveal">
+              <h3>How to use this planner</h3>
+              <ol class="steps">
+                <li>Pick "I have a budget" or "I want customers".</li>
+                <li>Choose Google, Meta or a split.</li>
+                <li>Replace the example numbers with your own best guesses.</li>
+                <li>Watch the funnel, the break-even click cost and the what-if cards.</li>
+                <li>Copy the summary or download the CSV to share with your partner, accountant or agency.</li>
+              </ol>
+              <p>Nothing you type is sent anywhere. The maths runs on your own phone or computer.</p>
+            </article>
+          </div>
+
+          <h2 id="faq" class="section-title faq-title">Questions owners ask</h2>
+          <div class="faq-list">
+            <details class="faq reveal"><summary>How much should I spend on Google Ads per month?</summary><p>Work backwards from customers, not from a round number. Decide how many new customers you want, guess your cost per click and conversion rates, and let the planner show the budget. Many local businesses in India start with ₹10,000 to ₹30,000 a month for a test, but the right number is the one where your cost per customer is lower than what a customer is worth to you.</p></details>
+            <details class="faq reveal"><summary>Is GST charged on Facebook ads in India?</summary><p>Yes. When Meta or Google bill you through their Indian entities, they add 18% GST on top of your ad spend. If your business is GST-registered and you add your GSTIN to the ad account, you can usually claim it back as input tax credit. Check with your accountant for your case.</p></details>
+            <details class="faq reveal"><summary>What is ROAS?</summary><p>ROAS means return on ad spend: revenue from ads divided by what you spent on ads. A ROAS of 3x means every ₹1 of ads brought back ₹3 of sales. In this planner, ROAS uses ad spend before GST, the way ad platforms report it.</p></details>
+            <details class="faq reveal"><summary>What is a good cost per lead?</summary><p>A good cost per lead is one you can afford. Multiply your lead-to-customer rate by what a customer is worth: if 1 in 5 leads buys and a customer is worth ₹2,000, each lead is worth about ₹400, so anything well under that is good for you.</p></details>
+            <details class="faq reveal"><summary>Google ads or Meta ads for a local shop?</summary><p>Google Search catches people who are already looking, like "dentist near me", so clicks cost more but convert better. Meta (Facebook and Instagram) creates demand with pictures and videos, so clicks are cheaper but people are less ready to buy. Many local shops start with Google for urgent needs and Meta for offers and repeat visits.</p></details>
+            <details class="faq reveal"><summary>How long before ads work?</summary><p>Expect the first two to four weeks to be a learning phase where results are weaker and costs are higher. Give a campaign at least a month, and ideally three, before judging it. That is why the planner includes a 3-month ramp.</p></details>
+            <details class="faq reveal"><summary>Are these numbers guaranteed?</summary><p>No. The planner only does the maths on your own guesses. Real results depend on your offer, your ad, your website or WhatsApp replies, your competitors and the season. Use it to plan and to spot which number matters most, then replace the guesses with real numbers after a few weeks.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="promo" aria-label="About Digital Veda">
+        <div class="card promo-card reveal">
+          <p>Want more customers from Google and Instagram? Digital Veda helps local businesses with local SEO, ads and short videos.</p>
+          <a class="btn btn-primary" href="https://digitalveda.in/">Visit Digital Veda</a>
+        </div>
+      </section>
+
+      <div id="selftest" class="selftest" hidden></div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 <a href="https://digitalveda.in/">Digital Veda</a> · <a href="https://digitalveda.in/tools/">Free tools for local businesses</a> · Open source (MIT)</p>
+    </footer>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
